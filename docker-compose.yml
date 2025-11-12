@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  dice-app:
+    build: .
+    ports:
+      - "8888:5000"
+    environment:
+      - DICE_SIDES=6
+    restart: unless-stopped
+
+  dice-app-20:
+    build: .
+    ports:
+      - "8889:5000"
+    environment:
+      - DICE_SIDES=20
+    restart: unless-stopped
